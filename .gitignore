@@ -1,5 +1,6 @@
 .DS_Store
 Skills claude/
+.claude/
 
 # Unused source material (not referenced by aerohub-v5.html)
 FORMATSIA*.pdf
